@@ -1,0 +1,7 @@
+{
+  "name": "POS Ayam Goreng Putra Wringin",
+  "description": "A sophisticated Point of Sale system for Ayam Goreng Putra Wringin featuring real-time order tracking, menu management, and AI-powered recommendations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
